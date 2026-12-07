@@ -1,9 +1,3 @@
-/**
- * Sub-Store 节点 [Host] 替换脚本
- * 功能：优先从 context.raw 读取 Surge 原文解析 [Host] 段并替换剩余节点的 p.server（无 context.raw 时回退 URL 拉取）；节点为空或拉取异常时回退本地缓存
- * 作者：https://github.com/Rabbit-Spec
- * 版本：0.0.5
- */
 
 const TLS_PROTOCOLS = new Set(["trojan", "anytls", "hysteria", "hysteria2", "tuic", "juicity"]);
 const IGNORED_HOST_KEYS = new Set(["localhost", "*.local"]);

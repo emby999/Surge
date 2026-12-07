@@ -1,10 +1,3 @@
-/*
- * Surge 网络详情
- * 由@Nebulosa-Cat编写
- * 由@Rabbit-Spec翻译
- * 更新日期：2024.09.09
- * 版本：3.4
- */
 
 /**
  * 网络请求封装为 Promise

@@ -1,10 +1,9 @@
-<a href="https://ifdian.net/a/Rabbit-Spec"><img src="https://img.shields.io/badge/Support-爱发电-orange.svg?style=flat-square&logo=afdian" alt="Support on Afdian"></a> <a href="https://t.me/RabbitSpec"><img src="https://img.shields.io/badge/Telegram-我的频道-26A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a> <a href="https://space.bilibili.com/7135720"><img src="https://img.shields.io/badge/Bilibili-汤圆__Lyric-FB7299.svg?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili 汤圆_Lyric"></a>
 <h1 align="center">Hide VPN Icon</h1>
 
 <h4 align="center">隐藏状态栏VPN图标</h4>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Spec/Hide-VPN-Icon/img/1.PNG" width="300"></img>
+<img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Spec/Hide-VPN-Icon/img/1.PNG" width="300"></img>
 </p>
 
 ## 功能
@@ -18,7 +17,7 @@
 >**TestFlight 版 5.20.0 (2433) 或更新版本**
 
 ### 2. 模块安装链接
-> **稳定版 :** https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Spec/Hide-VPN-Icon/Moore/Hide-VPN-Icon.sgmodule<br>
+> **稳定版 :** https://raw.githubusercontent.com/emby999/Surge/Master/Module/Spec/Hide-VPN-Icon/Moore/Hide-VPN-Icon.sgmodule<br>
 
 ### 3. 安装方式
 打开 Surge -> 模块 -> 安装新模块 -> 复制粘贴上方的安装链接 -> 完成!
@@ -31,21 +30,14 @@
 **两次更新之间建议 _ 间隔 5 分钟以上_，否则又几率页面缓存文档尚未更新导致更新失败<br>
 
 ## 共同作者
-**Rabbit-Spec<br>
 
 __以上順序不分排名__
 
 ---
 
-### 📢 Telegram 频道
 
-想第一时间获取 Surge 配置、模块与分流规则的更新通知，欢迎订阅频道。  
-👉 [点击加入 Telegram 频道](https://t.me/RabbitSpec)
 
-### ☕ 赞助与支持
 
-如果你觉得 **Rabbit-Spec** 的「Surge自用配置以及模块和脚本」项目对你有帮助，欢迎请我喝杯咖啡。  
-👉 [点击前往爱发电支持我](https://ifdian.net/a/Rabbit-Spec)
 
 ---
 

@@ -1,10 +1,3 @@
-/*
- * 由@smartmimi编写
- * 原脚本地址：https://raw.githubusercontent.com/smartmimi/conf/master/surge/timecard.js
- * 由@Rabbit-Spec修改
- * 更新日期：2022.06.22
- * 版本：1.0
-*/
 
 var tlist = {
   1: ["中秋", "2022-09-10"],

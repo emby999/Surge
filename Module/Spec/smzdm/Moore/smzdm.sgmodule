@@ -7,7 +7,6 @@
 ^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/other_modul - reject
 # 什么值得买_好价详情页红包小助手
 ^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/user_related_modul - reject
-# 什么值得买_Wiki(618晒物活动推广，将来可能不是广告)
 ^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/wiki_related_modul - reject
 
 [Script]

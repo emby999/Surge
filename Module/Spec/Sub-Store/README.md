@@ -1,11 +1,10 @@
-<a href="https://ifdian.net/a/Rabbit-Spec"><img src="https://img.shields.io/badge/Support-爱发电-orange.svg?style=flat-square&logo=afdian" alt="Support on Afdian"></a> <a href="https://t.me/RabbitSpec"><img src="https://img.shields.io/badge/Telegram-我的频道-26A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a> <a href="https://space.bilibili.com/7135720"><img src="https://img.shields.io/badge/Bilibili-汤圆__Lyric-FB7299.svg?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili 汤圆_Lyric"></a>
 <h1 align="center">Sub-Store</h1>
 
 <h4 align="center">一个本地的多机场节点整合、修改、自定义模块</h4>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Spec/Sub-Store/img/1.PNG" width="1080"></img>
-<img src="https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Spec/Sub-Store/img/2.PNG" width="1080"></img>
+<img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Spec/Sub-Store/img/1.PNG" width="1080"></img>
+<img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Spec/Sub-Store/img/2.PNG" width="1080"></img>
 </p>
 
 ## 功能
@@ -33,9 +32,9 @@
 >**TestFlight 版 4.11.0 (2014) 或更新版本**
 
 ### 2. 模块安装链接
-> **凌晨1点开始每6个小时同步 :** https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Spec/Sub-Store/Moore/6hours.sgmodule<br>
-> **早上5点开始每12个小时同步 :** https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Spec/Sub-Store/Moore/12hours.sgmodule<br>
-> **凌晨1点开始每24个小时同步 :** https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Spec/Sub-Store/Moore/24hours.sgmodule<br>
+> **凌晨1点开始每6个小时同步 :** https://raw.githubusercontent.com/emby999/Surge/Master/Module/Spec/Sub-Store/Moore/6hours.sgmodule<br>
+> **早上5点开始每12个小时同步 :** https://raw.githubusercontent.com/emby999/Surge/Master/Module/Spec/Sub-Store/Moore/12hours.sgmodule<br>
+> **凌晨1点开始每24个小时同步 :** https://raw.githubusercontent.com/emby999/Surge/Master/Module/Spec/Sub-Store/Moore/24hours.sgmodule<br>
 通常情况下建议使用「凌晨1点开始每24个小时同步」这个版本。
 
 ### 3. 安装方式
@@ -53,21 +52,14 @@
 
 ## 共同作者
 **Peng-YM<br>
-**Rabbit-Spec<br>
 
 __以上順序不分排名__
 
 ---
 
-### 📢 Telegram 频道
 
-想第一时间获取 Surge 配置、模块与分流规则的更新通知，欢迎订阅频道。  
-👉 [点击加入 Telegram 频道](https://t.me/RabbitSpec)
 
-### ☕ 赞助与支持
 
-如果你觉得 **Rabbit-Spec** 的「Surge自用配置以及模块和脚本」项目对你有帮助，欢迎请我喝杯咖啡。  
-👉 [点击前往爱发电支持我](https://ifdian.net/a/Rabbit-Spec)
 
 ---
 

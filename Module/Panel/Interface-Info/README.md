@@ -1,11 +1,10 @@
-<a href="https://ifdian.net/a/Rabbit-Spec"><img src="https://img.shields.io/badge/Support-爱发电-orange.svg?style=flat-square&logo=afdian" alt="Support on Afdian"></a> <a href="https://t.me/RabbitSpec"><img src="https://img.shields.io/badge/Telegram-我的频道-26A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a> <a href="https://space.bilibili.com/7135720"><img src="https://img.shields.io/badge/Bilibili-汤圆__Lyric-FB7299.svg?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili 汤圆_Lyric"></a>
 <h1 align="center"> Interface-Info (网络接口信息) </h1>
 
 <h4 align="center"> 一个基于 Surge 5 客户端展示网络接口信息面板工具 </h4>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Interface-Info//img/1.PNG" width="300"></img>
-<img src="https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Interface-Info//img/2.PNG" width="300"></img>
+<img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Interface-Info//img/1.PNG" width="300"></img>
+<img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Interface-Info//img/2.PNG" width="300"></img>
 </p>
 
 ## 功能
@@ -19,7 +18,7 @@
 >**AppStore 商店版 5.8.3 或更新版本**<br>
 
 ### 2. 模块安装链接
-> **紧凑版 :** https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Interface-Info/Moore/interface-info-ncompact.sgmodule<br>
+> **紧凑版 :** https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Interface-Info/Moore/interface-info-ncompact.sgmodule<br>
 > **常规版 :** https://raw.githubusercontent.com/Nebulosa-Cat/Surge/main/Panel/Interface-Info/interface-info-normal.sgmodule<br>
 
 ### 3. 安裝方式
@@ -35,21 +34,14 @@
 (检查更新是否完成) Surge -> 脚本 -> 编辑器 -> 載入需要更新的脚本 -> 检查代码是是否与网页最新版本相同**
 
 ## 来源
-## **https://t.me/zhetengsha/1147**
 
 __以上出场排名不分先后__
 
 ---
 
-### 📢 Telegram 频道
 
-想第一时间获取 Surge 配置、模块与分流规则的更新通知，欢迎订阅频道。  
-👉 [点击加入 Telegram 频道](https://t.me/RabbitSpec)
 
-### ☕ 赞助与支持
 
-如果你觉得 **Rabbit-Spec** 的「Surge自用配置以及模块和脚本」项目对你有帮助，欢迎请我喝杯咖啡。  
-👉 [点击前往爱发电支持我](https://ifdian.net/a/Rabbit-Spec)
 
 ---
 

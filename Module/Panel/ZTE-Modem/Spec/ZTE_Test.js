@@ -1,8 +1,3 @@
-/*
-* ZTE Modem Monitor Panel - Universal Version (Syntax Fixed v3)
-* GitHub: Rabbit-Spec/ZTE-Modem-TimeSync-Shortcut
-* v0.4
-*/
 
 const IP = "192.168.1.1";
 const USER = "root";

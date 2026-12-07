@@ -1,10 +1,9 @@
-<a href="https://ifdian.net/a/Rabbit-Spec"><img src="https://img.shields.io/badge/Support-爱发电-orange.svg?style=flat-square&logo=afdian" alt="Support on Afdian"></a> <a href="https://t.me/RabbitSpec"><img src="https://img.shields.io/badge/Telegram-我的频道-26A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a> <a href="https://space.bilibili.com/7135720"><img src="https://img.shields.io/badge/Bilibili-汤圆__Lyric-FB7299.svg?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili 汤圆_Lyric"></a>
 <h1 align="center">机场流量信息</h1>
 
 <h4 align="center">一个可以查看你机场剩余流量/重置流量日期/套餐到期等功能的面板 </h4>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Sub-info/img/Sub_info.PNG" width="300"></img>
+<img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Sub-info/img/Sub_info.PNG" width="300"></img>
 </p>
 
 ## 功能
@@ -21,8 +20,8 @@
 >**TestFlight 版 4.11.0 (2014) 或更新版本**
 
 ### 2. 模块安装链接
-> **稳定版 :** https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Sub-info/Moore/Sub-info.sgmodule<br>
-> **Max版 :** https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Sub-info/Moore/Sub-info_Max.sgmodule<br>
+> **稳定版 :** https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Sub-info/Moore/Sub-info.sgmodule<br>
+> **Max版 :** https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Sub-info/Moore/Sub-info_Max.sgmodule<br>
 
 ### 3. 安装方式
 打开 Surge -> 模块 -> 新建本地模块 -> 复制粘贴上方的安装链接里的模块内容到本地（不是复制链接！）-> 先将带有流量信息的节点订阅链接encode，用encode后的链接替换"url="后面的[机场节点链接] -> 完成!
@@ -39,21 +38,14 @@
 
 ## 共同作者
 **mieqq<br>
-**Rabbit-Spec<br>
 
 __以上順序不分排名__
 
 ---
 
-### 📢 Telegram 频道
 
-想第一时间获取 Surge 配置、模块与分流规则的更新通知，欢迎订阅频道。  
-👉 [点击加入 Telegram 频道](https://t.me/RabbitSpec)
 
-### ☕ 赞助与支持
 
-如果你觉得 **Rabbit-Spec** 的「Surge自用配置以及模块和脚本」项目对你有帮助，欢迎请我喝杯咖啡。  
-👉 [点击前往爱发电支持我](https://ifdian.net/a/Rabbit-Spec)
 
 ---
 

@@ -1,16 +1,10 @@
-<h1 align="center">机场流量信息</h1>
 
-<h4 align="center">一个可以查看你机场剩余流量/重置流量日期/套餐到期等功能的面板 </h4>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Sub-info/img/Sub_info.PNG" width="300"></img>
 </p>
 
 ## 功能
-1. 查看你机场当前剩余的流量
-2. 查看你机场购买套餐的流量
-3. 查看你机场重置流量的日期
-4. 查看你机场套餐到期的日期
 
 ## How to use
 ### 1. 安装环境
@@ -24,7 +18,6 @@
 > **Max版 :** https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Sub-info/Moore/Sub-info_Max.sgmodule<br>
 
 ### 3. 安装方式
-打开 Surge -> 模块 -> 新建本地模块 -> 复制粘贴上方的安装链接里的模块内容到本地（不是复制链接！）-> 先将带有流量信息的节点订阅链接encode，用encode后的链接替换"url="后面的[机场节点链接] -> 完成!
 
 **encode链接：** https://www.urlencoder.org
 
@@ -49,10 +42,5 @@ __以上順序不分排名__
 
 ---
 
-## 我用的机场
-**我用着好用不代表你用着也好用，如果想要入手的话，建议先买一个月体验一下。任何机场都有跑路的可能。**<br>
-> **「Nexitally」:** [佩奇家主站，一家全线中转线路的高端机场，延迟低速度快。](https://nxonearth.com/signupbyemail.aspx?MemberCode=0b532ff85dda43e595fb1ae17843ae6d20211110231626) <br>
 
-> **「肯の机」:** [三网优化高端直连机场，直连机场天花板，支持协议丰富。](https://kendeji.io/#/auth?invite=uuYIpWNi) <br>
 
-> **「TAG」:** [目前共有90+个国家地区节点，覆盖范围目前是机场里最广的。](482469.l49.net) <br>

@@ -1,15 +1,12 @@
 <h1 align="center">Sub-Sync</h1>
 
-<h4 align="center">同步单个机场的 Surge 节点列表与 DoH / Host 模块</h4>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Panel/Sub-Sync/img/Sub-Sync.PNG" width="300"></img>
 </p>
 
 ## 功能
-1. 拆分单个机场的 Surge 托管链接，输出节点列表（`/nodes.list`）与 DoH / Host 模块（`/module.sgmodule`），不覆盖主配置中的 `dns-server`、`[Proxy Group]` 与 `[Rule]`
 2. 自动过滤内置策略与无效回环节点，重名节点自动编号，并透传 `Subscription-Userinfo` 流量及到期信息
-3. 兼容机场订阅开关：上游返回非配置内容、空节点或提示节点时拦截返回 `502` 并保留本地缓存；`/module.sgmodule` 直连刷新失败时自动降级沿用旧缓存
 4. 面板展示缓存状态、节点数量、DoH / Host 条目数、流量与到期信息及最后同步时间，支持手动点击刷新
 
 ## How to use
@@ -24,7 +21,6 @@
 ### 3. 参数说明
 | 参数名 | 默认值 | 说明 |
 | --- | --- | --- |
-| `url` | `none` | 机场 Surge 托管订阅链接（必填） |
 | `doh` | `true` | 是否同步上游加密 DNS（`true` / `false`） |
 | `merge_mode` | `override` | DoH 合并模式（`override` / `append` / `insert`） |
 
@@ -32,7 +28,6 @@
 1. 打开 **Surge → 模块 → 通过 URL 安装**，粘贴主模块安装链接并填写参数（`url` 为必填项）
 2. 启用主模块后，在需要引入节点的策略组中配置：`policy-path = http://sub.sync/nodes.list`
 3. 如需同步上游加密 DNS 与 Host，在 **Surge → 模块 → 通过 URL 安装** 中添加 `http://sub.sync/module.sgmodule` 并启用
-4. 如机场带有订阅开关：开启订阅开关 → 点击面板右上角刷新按钮同步缓存 → 在 Surge 中执行「更新外部资源」（60 秒内直接复用面板缓存，无需重复请求上游；如需跳过缓存强制直连拉取，可请求 `http://sub.sync/nodes.list?force=1`）
 
 **两次更新之间建议间隔 5 分钟以上，否则可能因 GitHub Raw 缓存未刷新导致更新失败。**
 
@@ -46,10 +41,5 @@
 
 ---
 
-## 我用的机场
-**我用着好用不代表你用着也好用，如果想要入手的话，建议先买一个月体验一下。任何机场都有跑路的可能。**<br>
-> **「Nexitally」:** [佩奇家主站，一家全线中转线路的高端机场，延迟低速度快。](https://nxonearth.com/signupbyemail.aspx?MemberCode=0b532ff85dda43e595fb1ae17843ae6d20211110231626) <br>
 
-> **「肯の机」:** [三网优化高端直连机场，直连机场天花板，支持协议丰富。](https://kendeji.io/#/auth?invite=uuYIpWNi) <br>
 
-> **「TAG」:** [目前共有90+个国家地区节点，覆盖范围目前是机场里最广的。](482469.l49.net) <br>

@@ -1,6 +1,5 @@
 <h1 align="center">Sub-Store</h1>
 
-<h4 align="center">一个本地的多机场节点整合、修改、自定义模块</h4>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/emby999/Surge/Master/Module/Spec/Sub-Store/img/1.PNG" width="1080"></img>
@@ -8,8 +7,6 @@
 </p>
 
 ## 功能
-1. 可以方便的整合单个或多个机场的节点信息
-2. 可以容易的对机场节点的名字、排序、筛选等进行修改
 3. 可以快捷把整合好的节点信息进行多设备同步
 4. 可以在后台定时将Sub-Store的订阅同步至gist
 
@@ -63,10 +60,4 @@ __以上順序不分排名__
 
 ---
 
-## 我用的机场
-**我用着好用不代表你用着也好用，如果想要入手的话，建议先买一个月体验一下。任何机场都有跑路的可能。**<br>
-> **「Nexitally」:** [佩奇家主站，一家全线中转线路的高端机场，延迟低速度快。](https://nxonearth.com/signupbyemail.aspx?MemberCode=0b532ff85dda43e595fb1ae17843ae6d20211110231626) <br>
 
-> **「肯の机」:** [三网优化高端直连机场，直连机场天花板，支持协议丰富。](https://kendeji.io/#/auth?invite=uuYIpWNi) <br>
-
-> **「TAG」:** [目前共有90+个国家地区节点，覆盖范围目前是机场里最广的。](482469.l49.net) <br>

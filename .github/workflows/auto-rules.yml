@@ -6,9 +6,6 @@
 name: Auto-Surge-Rules
 
 on:
-  schedule:
-    # 每天 04:00 (UTC+8)
-    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:

@@ -1,6 +1,4 @@
-# NAME: 深巷有喵的「Proxy」规则
-# AUTHOR: Rabbit-Spec
-# REPO: https://github.com/Rabbit-Spec/Surge
+# REPO: https://github.com/emby999/Surge
 # UPDATED: 2026.12.19 07:12:31
 # TOTAL: 26875
 
@@ -21,7 +19,6 @@ DOMAIN-SUFFIX,home-assistant.io
 DOMAIN-SUFFIX,betterdisplay.pro
 # TikTok
 DOMAIN-SUFFIX,tiktokcdn.com
-# ======= Telegram（Sukka） ========
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
 IP-CIDR,91.108.8.0/21,no-resolve

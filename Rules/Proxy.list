@@ -1,6 +1,8 @@
-# REPO: https://github.com/emby999/Surge
-# UPDATED: 2026.12.21 06:55:11
-# TOTAL: 26918
+# NAME: 深巷有喵的「Proxy」规则
+# AUTHOR: Rabbit-Spec
+# REPO: https://github.com/Rabbit-Spec/Surge
+# UPDATED: 2026.12.22 08:07:41
+# TOTAL: 26919
 
 # ======= 手动维护规则 ========
 # SNBFORUMS
@@ -19,6 +21,7 @@ DOMAIN-SUFFIX,home-assistant.io
 DOMAIN-SUFFIX,betterdisplay.pro
 # TikTok
 DOMAIN-SUFFIX,tiktokcdn.com
+# ======= Telegram（Sukka） ========
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
 IP-CIDR,91.108.8.0/21,no-resolve
@@ -24482,6 +24485,7 @@ DOMAIN-SUFFIX,vodafoneziggo.nl
 DOMAIN-SUFFIX,voicettank.org
 DOMAIN-SUFFIX,vokevr.com
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,volvo
 DOMAIN-SUFFIX,volvo-truck.nl
 DOMAIN-SUFFIX,volvo.ca

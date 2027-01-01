@@ -1,11 +1,3 @@
-/**
- * Sub-Store 节点 [Host] 替换脚本
- * 功能：优先从 context.raw 读取 Surge 原文解析 [Host] 段并替换剩余节点的 p.server（无有效 Surge context.raw 时按需回退 URL 拉取）；拉取失败或节点为空时按 TTL 回退本地缓存
- * 参数（$arguments）：preferV4=1&preferV6=0&ttl=259200&fallbackProxies=1&fixWsHost=1&httpFallback=1&failCooldown=600&timeout=8000&ua=Surge%20iOS/4063&maxHops=5
- * 作者：https://github.com/Rabbit-Spec
- * 日期：2027-01-01
- * 版本：0.0.6
- */
 
 const TLS_PROTOCOLS = new Set([
   "trojan",
@@ -258,7 +250,6 @@ function handleSurgeBody($, subKey, cacheKey, coolKey, body, origin, options) {
     return { ...parsed, origin, valid: true };
   }
 
-  // 完整有效配置（含 [Proxy]）但无 [Host]：视为机场已取消映射，主动清理旧缓存避免死锁旧 IP
   if (hasProxySection(body)) {
     removeCache(coolKey, $);
     removeCache(cacheKey, $);
@@ -704,9 +695,6 @@ function compileGlob(pattern) {
   return new RegExp(`^${escaped}$`, "i");
 }
 
-/**
- * Surge 原生对 Alias 不做二次匹配；此处保留最多 maxHops 跳以兼容部分机场的多层域名别名映射
- */
 function resolveHost(host, rules, maxHops = 5) {
   if (!Array.isArray(rules) || rules.length === 0) return String(host).trim();
 
